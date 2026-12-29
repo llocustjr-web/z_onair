@@ -1,0 +1,109 @@
+<svg xmlns="http://w3.org" viewBox="0 0 860 360" width="860" height="360">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .title { font: 700 18px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #f0f6fc; }
+      .subtitle { font: 400 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8b949e; }
+      .label { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e6edf3; }
+      .morph { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .tick-text { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #6e7681; }
+      .grid-line { stroke: #21262d; stroke-width: 1; stroke-dasharray: 4 4; }
+      .bar-blue-1 { fill: #1f6feb; }
+      .bar-blue-2 { fill: #388bfd; }
+      .bar-red-1 { fill: #da3633; }
+      .bar-red-2 { fill: #f85149; }
+      .glyph-char { font: 700 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #ffffff; text-anchor: middle; }
+      .delta-line { stroke: #d29922; stroke-width: 1.5; stroke-dasharray: 3 3; }
+      .delta-text { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e3b341; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="1" y="1" width="858" height="358" rx="10" class="bg" />
+
+  <!-- Header -->
+  <text x="32" y="38" class="title">zs.corner4 — Symbolic Display Scale</text>
+  <text x="32" y="60" class="subtitle">Base Unit: 1 glyph = 10⁻¹⁵ light-year (≈ 9.4607 m)</text>
+
+  <!-- Vertical Gridlines (0 to 16 glyphs, 44px per glyph starting at x=64) -->
+  <g id="grid">
+    <line x1="64" y1="85" x2="64" y2="295" stroke="#484f58" stroke-width="1.5" />
+    <text x="64" y="315" class="tick-text" text-anchor="middle">0</text>
+    <text x="64" y="330" class="tick-text" text-anchor="middle">0 ly</text>
+
+    <line x1="196" y1="85" x2="196" y2="295" class="grid-line" />
+    <text x="196" y="315" class="tick-text" text-anchor="middle">3g</text>
+
+    <line x1="284" y1="85" x2="284" y2="295" class="grid-line" />
+    <text x="284" y="315" class="tick-text" text-anchor="middle">5g</text>
+
+    <line x1="592" y1="85" x2="592" y2="295" class="grid-line" />
+    <text x="592" y="315" class="tick-text" text-anchor="middle">12g</text>
+    <text x="592" y="330" class="tick-text" text-anchor="middle">1.2×10⁻¹⁴ ly</text>
+
+    <line x1="724" y1="85" x2="724" y2="295" class="grid-line" />
+    <text x="724" y="315" class="tick-text" text-anchor="middle">15g</text>
+    <text x="724" y="330" class="tick-text" text-anchor="middle">1.5×10⁻¹⁴ ly</text>
+  </g>
+
+  <!-- Token 1: AUDIOGENERATION (15 glyphs = 660px) -->
+  <g transform="translate(0, 95)">
+    <circle cx="42" cy="10" r="6" fill="#388bfd" />
+    <text x="64" y="15" class="label">AUDIOGENERATION</text>
+    <text x="205" y="15" class="morph">audio (attributive noun, 5) + generation (head noun, 10) — 15 letters (≈ 141.91 m)</text>
+
+    <!-- Attributive Noun Block (5 glyphs * 44px = 220px) -->
+    <rect x="64" y="26" width="220" height="34" rx="4" class="bar-blue-1" />
+    <!-- Head Noun Block (10 glyphs * 44px = 440px) -->
+    <rect x="284" y="26" width="440" height="34" rx="4" class="bar-blue-2" />
+    <line x1="284" y1="26" x2="284" y2="60" stroke="#0d1117" stroke-width="2" />
+
+    <!-- Individual Glyph Letters -->
+    <text x="86" y="48" class="glyph-char">A</text>
+    <text x="130" y="48" class="glyph-char">U</text>
+    <text x="174" y="48" class="glyph-char">D</text>
+    <text x="218" y="48" class="glyph-char">I</text>
+    <text x="262" y="48" class="glyph-char">O</text>
+    <text x="306" y="48" class="glyph-char">G</text>
+    <text x="350" y="48" class="glyph-char">E</text>
+    <text x="394" y="48" class="glyph-char">N</text>
+    <text x="438" y="48" class="glyph-char">E</text>
+    <text x="482" y="48" class="glyph-char">R</text>
+    <text x="526" y="48" class="glyph-char">A</text>
+    <text x="570" y="48" class="glyph-char">T</text>
+    <text x="614" y="48" class="glyph-char">I</text>
+    <text x="658" y="48" class="glyph-char">O</text>
+    <text x="702" y="48" class="glyph-char">N</text>
+  </g>
+
+  <!-- Token 2: NOTSUPPORTED (12 glyphs = 528px) -->
+  <g transform="translate(0, 195)">
+    <circle cx="42" cy="10" r="6" fill="#f85149" />
+    <text x="64" y="15" class="label">NOTSUPPORTED</text>
+    <text x="180" y="15" class="morph">not (negator, 3) + supported (past-participle adj., 9) — 12 letters (≈ 113.53 m)</text>
+
+    <!-- Negator Block (3 glyphs * 44px = 132px) -->
+    <rect x="64" y="26" width="132" height="34" rx="4" class="bar-red-1" />
+    <!-- Past-Participle Adj Block (9 glyphs * 44px = 396px) -->
+    <rect x="196" y="26" width="396" height="34" rx="4" class="bar-red-2" />
+    <line x1="196" y1="26" x2="196" y2="60" stroke="#0d1117" stroke-width="2" />
+
+    <!-- Individual Glyph Letters -->
+    <text x="86" y="48" class="glyph-char">N</text>
+    <text x="130" y="48" class="glyph-char">O</text>
+    <text x="174" y="48" class="glyph-char">T</text>
+    <text x="218" y="48" class="glyph-char">S</text>
+    <text x="262" y="48" class="glyph-char">U</text>
+    <text x="306" y="48" class="glyph-char">P</text>
+    <text x="350" y="48" class="glyph-char">P</text>
+    <text x="394" y="48" class="glyph-char">O</text>
+    <text x="438" y="48" class="glyph-char">R</text>
+    <text x="482" y="48" class="glyph-char">T</text>
+    <text x="526" y="48" class="glyph-char">E</text>
+    <text x="570" y="48" class="glyph-char">D</text>
+
+    <!-- Delta Bracket (12g to 15g) -->
+    <line x1="592" y1="43" x2="724" y2="43" class="delta-line" />
+    <text x="658" y="36" class="delta-text" text-anchor="middle">Δ = 3g (3×10⁻¹⁵ ly)</text>
+  </g>
+</svg>
